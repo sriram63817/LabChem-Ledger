@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Private uploaded documents
+backend/private_uploads/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build files
+frontend/dist/
+backend/uploads/

@@ -1,0 +1,659 @@
+{
+  "chemicals": [
+    {
+      "chemicalName": "Hydrochloric Acid",
+      "chemicalCode": "CHM001",
+      "formula": "HCl",
+      "casNumber": "7647-01-0",
+      "category": "Acid",
+      "physicalState": "Liquid",
+      "hazardClassification": [
+        "Corrosive"
+      ],
+      "minimumStockLevel": 500,
+      "unit": "ml"
+    },
+    {
+      "chemicalName": "Sodium Hydroxide",
+      "chemicalCode": "CHM002",
+      "formula": "NaOH",
+      "casNumber": "1310-73-2",
+      "category": "Base",
+      "physicalState": "Solid",
+      "hazardClassification": [
+        "Corrosive"
+      ],
+      "minimumStockLevel": 500,
+      "unit": "g"
+    },
+    {
+      "chemicalName": "Acetone",
+      "chemicalCode": "CHM003",
+      "formula": "C3H6O",
+      "casNumber": "67-64-1",
+      "category": "Solvent",
+      "physicalState": "Liquid",
+      "hazardClassification": [
+        "Flammable"
+      ],
+      "minimumStockLevel": 1,
+      "unit": "L"
+    }
+  ],
+  "batches": [
+    {
+      "chemicalCode": "CHM001",
+      "batchNumber": "HCL-001",
+      "supplier": "Sample Supplier",
+      "purchaseDate": "2025-01-10",
+      "expiryDate": "2026-11-30",
+      "purchasedQuantity": 1000,
+      "unit": "ml",
+      "storageLocation": "Store Room A"
+    },
+    {
+      "chemicalCode": "CHM001",
+      "batchNumber": "HCL-002",
+      "supplier": "Sample Supplier",
+      "purchaseDate": "2026-06-01",
+      "expiryDate": "2028-06-01",
+      "purchasedQuantity": 2000,
+      "unit": "ml",
+      "storageLocation": "Store Room A"
+    },
+    {
+      "chemicalCode": "CHM002",
+      "batchNumber": "NAOH-001",
+      "supplier": "Sample Supplier",
+      "purchaseDate": "2026-02-15",
+      "expiryDate": "2027-01-10",
+      "purchasedQuantity": 1000,
+      "unit": "g",
+      "storageLocation": "Store Room A"
+    },
+    {
+      "chemicalCode": "CHM003",
+      "batchNumber": "ACE-001",
+      "supplier": "Sample Supplier",
+      "purchaseDate": "2026-05-20",
+      "expiryDate": "2027-12-31",
+      "purchasedQuantity": 0.5,
+      "unit": "L",
+      "storageLocation": "Store Room A"
+    }
+  ],
+  "usageRecords": [
+    {
+      "chemicalCode": "CHM001",
+      "batchNumber": "HCL-001",
+      "quantity": 25,
+      "purpose": "Acid-base titration preparation",
+      "usageDate": "2026-01-12",
+      "notes": "Used for standard solution preparation."
+    },
+    {
+      "chemicalCode": "CHM001",
+      "batchNumber": "HCL-002",
+      "quantity": 40,
+      "purpose": "Sample digestion",
+      "usageDate": "2026-06-08",
+      "notes": "Used in sample digestion procedure."
+    },
+    {
+      "chemicalCode": "CHM001",
+      "batchNumber": "HCL-002",
+      "quantity": 15,
+      "purpose": "Glassware cleaning",
+      "usageDate": "2026-07-14",
+      "notes": "Routine acid cleaning for glassware."
+    },
+    {
+      "chemicalCode": "CHM001",
+      "batchNumber": "HCL-002",
+      "quantity": 30,
+      "purpose": "Calibration standard",
+      "usageDate": "2026-08-20",
+      "notes": "Prepared calibration standard."
+    },
+    {
+      "chemicalCode": "CHM001",
+      "batchNumber": "HCL-002",
+      "quantity": 20,
+      "purpose": "Buffer adjustment",
+      "usageDate": "2026-09-11",
+      "notes": "Used for pH adjustment in testing."
+    },
+    {
+      "chemicalCode": "CHM002",
+      "batchNumber": "NAOH-001",
+      "quantity": 50,
+      "purpose": "Saponification test",
+      "usageDate": "2026-03-10",
+      "notes": "Used in soap quality testing."
+    },
+    {
+      "chemicalCode": "CHM002",
+      "batchNumber": "NAOH-001",
+      "quantity": 35,
+      "purpose": "Acid neutralization",
+      "usageDate": "2026-04-18",
+      "notes": "Neutralized acidic laboratory waste."
+    },
+    {
+      "chemicalCode": "CHM002",
+      "batchNumber": "NAOH-001",
+      "quantity": 25,
+      "purpose": "Titration analysis",
+      "usageDate": "2026-06-25",
+      "notes": "Used for volumetric titration."
+    },
+    {
+      "chemicalCode": "CHM002",
+      "batchNumber": "NAOH-001",
+      "quantity": 45,
+      "purpose": "Cleaning solution",
+      "usageDate": "2026-08-05",
+      "notes": "Prepared alkaline cleaning solution."
+    },
+    {
+      "chemicalCode": "CHM002",
+      "batchNumber": "NAOH-001",
+      "quantity": 30,
+      "purpose": "Water alkalinity test",
+      "usageDate": "2026-10-02",
+      "notes": "Used for alkalinity measurement."
+    },
+    {
+      "chemicalCode": "CHM003",
+      "batchNumber": "ACE-001",
+      "quantity": 0.08,
+      "purpose": "Solvent extraction",
+      "usageDate": "2026-06-22",
+      "notes": "Used for organic solvent extraction."
+    },
+    {
+      "chemicalCode": "CHM003",
+      "batchNumber": "ACE-001",
+      "quantity": 0.12,
+      "purpose": "Sample preparation",
+      "usageDate": "2026-07-06",
+      "notes": "Prepared samples for analysis."
+    },
+    {
+      "chemicalCode": "CHM003",
+      "batchNumber": "ACE-001",
+      "quantity": 0.05,
+      "purpose": "HPLC cleaning",
+      "usageDate": "2026-08-16",
+      "notes": "Instrument rinsing and cleaning."
+    },
+    {
+      "chemicalCode": "CHM003",
+      "batchNumber": "ACE-001",
+      "quantity": 0.1,
+      "purpose": "Solvent rinsing",
+      "usageDate": "2026-09-03",
+      "notes": "Rinsed laboratory apparatus."
+    },
+    {
+      "chemicalCode": "CHM003",
+      "batchNumber": "ACE-001",
+      "quantity": 0.07,
+      "purpose": "Chromatography trial",
+      "usageDate": "2026-10-15",
+      "notes": "Used for chromatography method trial."
+    },
+    {
+      "chemicalCode": "CHM001",
+      "batchNumber": "HCL-002",
+      "quantity": 18,
+      "purpose": "Metal surface cleaning",
+      "usageDate": "2026-11-05",
+      "notes": "Controlled cleaning of laboratory equipment."
+    },
+    {
+      "chemicalCode": "CHM002",
+      "batchNumber": "NAOH-001",
+      "quantity": 22,
+      "purpose": "Protein precipitation test",
+      "usageDate": "2026-11-18",
+      "notes": "Used in precipitation experiment."
+    },
+    {
+      "chemicalCode": "CHM003",
+      "batchNumber": "ACE-001",
+      "quantity": 0.06,
+      "purpose": "Residue removal",
+      "usageDate": "2026-11-27",
+      "notes": "Removed organic residues from glassware."
+    },
+    {
+      "chemicalCode": "CHM001",
+      "batchNumber": "HCL-002",
+      "quantity": 12,
+      "purpose": "Student practical experiment",
+      "usageDate": "2026-12-10",
+      "notes": "Used during supervised practical work."
+    },
+    {
+      "chemicalCode": "CHM002",
+      "batchNumber": "NAOH-001",
+      "quantity": 28,
+      "purpose": "Waste neutralization trial",
+      "usageDate": "2026-12-20",
+      "notes": "Neutralization trial for acidic waste."
+    }
+  ],
+  "safetyRecords": [
+    {
+      "recordType": "Inspection",
+      "title": "Acid cabinet inspection - January",
+      "description": "Monthly inspection of the hydrochloric acid storage cabinet.",
+      "severity": "Low",
+      "chemicalCode": "CHM001",
+      "location": "Lab 1",
+      "findings": "Cabinet clean and labels legible.",
+      "correctiveAction": "Continue monthly inspection schedule.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "Incident",
+      "title": "Acetone spill near workbench",
+      "description": "Small acetone spill occurred during solvent transfer.",
+      "severity": "Medium",
+      "chemicalCode": "CHM003",
+      "location": "Lab 1",
+      "findings": "Container seal was loose.",
+      "correctiveAction": "Cleaned spill and replaced container seal.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "PPE Compliance",
+      "title": "Safety goggles compliance check",
+      "description": "Inspect laboratory staff use of safety goggles.",
+      "severity": "Low",
+      "location": "Lab 1",
+      "findings": "All staff wore approved goggles.",
+      "correctiveAction": "Record compliance and continue monitoring.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "Safety Training",
+      "title": "Chemical spill response training",
+      "description": "Hands-on training for chemical spill containment and reporting.",
+      "severity": "Medium",
+      "location": "Training Room",
+      "findings": "Training attendance was 92 percent.",
+      "correctiveAction": "Schedule makeup training for absent staff.",
+      "status": "In Progress"
+    },
+    {
+      "recordType": "Inspection",
+      "title": "Sodium hydroxide storage review",
+      "description": "Check storage conditions and container integrity for sodium hydroxide.",
+      "severity": "Medium",
+      "chemicalCode": "CHM002",
+      "location": "Chemical Store",
+      "findings": "One secondary container lacked a visible label.",
+      "correctiveAction": "Apply compliant secondary container label.",
+      "status": "Open"
+    },
+    {
+      "recordType": "Incident",
+      "title": "Minor acid splash during dilution",
+      "description": "Small splash reached a safety apron while preparing a dilute acid solution.",
+      "severity": "High",
+      "chemicalCode": "CHM001",
+      "location": "Fume Hood 2",
+      "findings": "Splash shield was not correctly positioned.",
+      "correctiveAction": "Reposition shield and reinforce dilution procedure training.",
+      "status": "In Progress"
+    },
+    {
+      "recordType": "PPE Compliance",
+      "title": "Glove replacement audit",
+      "description": "Audit disposable glove usage and replacement frequency.",
+      "severity": "Low",
+      "location": "Lab 2",
+      "findings": "Gloves were replaced after contamination.",
+      "correctiveAction": "Maintain current glove-change procedure.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "Safety Training",
+      "title": "Fume hood operation refresher",
+      "description": "Refresher session on fume hood airflow and safe operation.",
+      "severity": "Low",
+      "location": "Training Room",
+      "findings": "Staff demonstrated correct sash operation.",
+      "correctiveAction": "Add annual refresher to compliance calendar.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "Inspection",
+      "title": "Fume hood airflow inspection",
+      "description": "Verify airflow indicators and sash operating positions.",
+      "severity": "Medium",
+      "location": "Lab 1",
+      "findings": "One hood monitor required recalibration.",
+      "correctiveAction": "Request engineering recalibration.",
+      "status": "Open"
+    },
+    {
+      "recordType": "Incident",
+      "title": "Broken glassware in acid wash area",
+      "description": "A glass beaker broke near the acid wash sink.",
+      "severity": "Medium",
+      "location": "Lab 1",
+      "findings": "Chipped beaker was in use.",
+      "correctiveAction": "Remove damaged glassware and inspect all nearby items.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "PPE Compliance",
+      "title": "Apron availability check",
+      "description": "Verify chemical-resistant aprons are available and usable.",
+      "severity": "Low",
+      "location": "Lab 1",
+      "findings": "One apron had a worn closure.",
+      "correctiveAction": "Replace the worn apron.",
+      "status": "In Progress"
+    },
+    {
+      "recordType": "Safety Training",
+      "title": "Emergency eyewash station training",
+      "description": "Training on locating and using emergency eyewash stations.",
+      "severity": "Medium",
+      "location": "Laboratory Corridor",
+      "findings": "Two staff members needed reminder on activation procedure.",
+      "correctiveAction": "Provide supervised walkthrough for all affected staff.",
+      "status": "In Progress"
+    },
+    {
+      "recordType": "Inspection",
+      "title": "Eyewash station weekly check",
+      "description": "Verify eyewash stations are accessible and operational.",
+      "severity": "Low",
+      "location": "Lab 1",
+      "findings": "Station clear and flow test successful.",
+      "correctiveAction": "Continue weekly testing.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "Incident",
+      "title": "Sodium hydroxide dust exposure",
+      "description": "Dust escaped while dispensing sodium hydroxide pellets.",
+      "severity": "High",
+      "chemicalCode": "CHM002",
+      "location": "Weighing Room",
+      "findings": "Dispensing was performed outside the enclosure.",
+      "correctiveAction": "Move dispensing to designated containment area.",
+      "status": "In Progress"
+    },
+    {
+      "recordType": "PPE Compliance",
+      "title": "Respiratory protection inventory",
+      "description": "Review availability and inspection status of respiratory PPE.",
+      "severity": "Medium",
+      "location": "PPE Store",
+      "findings": "Replacement cartridges were missing for one mask size.",
+      "correctiveAction": "Procure approved replacement cartridges.",
+      "status": "Open"
+    },
+    {
+      "recordType": "Safety Training",
+      "title": "Hazard communication workshop",
+      "description": "Workshop covering labels, SDS access, and chemical hazards.",
+      "severity": "Low",
+      "location": "Training Room",
+      "findings": "Staff understood SDS navigation.",
+      "correctiveAction": "Publish workshop recap and SDS quick guide.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "Inspection",
+      "title": "Solvent cabinet inventory audit",
+      "description": "Inspect solvent quantities and cabinet compatibility controls.",
+      "severity": "Medium",
+      "chemicalCode": "CHM003",
+      "location": "Solvent Store",
+      "findings": "Acetone quantity was within approved limits.",
+      "correctiveAction": "Maintain inventory limits and monthly audit.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "Incident",
+      "title": "Flammable liquid vapor odor",
+      "description": "Staff reported a solvent odor near the preparation bench.",
+      "severity": "High",
+      "chemicalCode": "CHM003",
+      "location": "Preparation Area",
+      "findings": "Ventilation airflow appeared lower than normal.",
+      "correctiveAction": "Stop solvent use and inspect ventilation system.",
+      "status": "Open"
+    },
+    {
+      "recordType": "PPE Compliance",
+      "title": "Closed-toe shoe inspection",
+      "description": "Verify closed-toe footwear compliance in hazardous areas.",
+      "severity": "Low",
+      "location": "Lab 2",
+      "findings": "Two visitors were provided temporary footwear.",
+      "correctiveAction": "Strengthen visitor entry checks.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "Safety Training",
+      "title": "Fire extinguisher use demonstration",
+      "description": "Demonstrate correct fire extinguisher selection and use.",
+      "severity": "Medium",
+      "location": "Main Corridor",
+      "findings": "Staff correctly identified extinguisher types.",
+      "correctiveAction": "Schedule annual hands-on certification.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "Inspection",
+      "title": "Emergency shower accessibility check",
+      "description": "Confirm emergency shower is accessible and unobstructed.",
+      "severity": "Low",
+      "location": "Lab 2",
+      "findings": "Floor marking remained visible and access clear.",
+      "correctiveAction": "Continue quarterly inspection.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "Incident",
+      "title": "Trip hazard near chemical cart",
+      "description": "A chemical transfer cart obstructed an exit route.",
+      "severity": "Medium",
+      "location": "Lab Corridor",
+      "findings": "Cart was parked outside designated bay.",
+      "correctiveAction": "Mark cart parking area and warn staff.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "PPE Compliance",
+      "title": "Face shield condition audit",
+      "description": "Review face shields for scratches, cracks, and fit.",
+      "severity": "Medium",
+      "location": "PPE Store",
+      "findings": "Three shields required replacement.",
+      "correctiveAction": "Remove damaged shields from circulation.",
+      "status": "In Progress"
+    },
+    {
+      "recordType": "Safety Training",
+      "title": "Waste segregation awareness session",
+      "description": "Training on hazardous and non-hazardous laboratory waste segregation.",
+      "severity": "Low",
+      "location": "Training Room",
+      "findings": "Color-coding knowledge improved.",
+      "correctiveAction": "Place refresher posters near waste stations.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "Inspection",
+      "title": "Hazardous waste collection review",
+      "description": "Inspect waste containers, labels, and accumulation areas.",
+      "severity": "High",
+      "location": "Waste Store",
+      "findings": "One waste container was missing a start date.",
+      "correctiveAction": "Update label and segregate incompatible waste.",
+      "status": "Open"
+    },
+    {
+      "recordType": "Incident",
+      "title": "Incorrect waste container used",
+      "description": "Small solvent waste sample was placed in an aqueous waste container.",
+      "severity": "High",
+      "chemicalCode": "CHM003",
+      "location": "Waste Station",
+      "findings": "Waste labels were obscured by nearby equipment.",
+      "correctiveAction": "Relocate labels and retrain responsible staff.",
+      "status": "In Progress"
+    },
+    {
+      "recordType": "PPE Compliance",
+      "title": "Laboratory coat inspection",
+      "description": "Audit laboratory coats for damage and contamination.",
+      "severity": "Low",
+      "location": "Lab 1",
+      "findings": "Four coats were due for replacement.",
+      "correctiveAction": "Issue replacement coats.",
+      "status": "Open"
+    },
+    {
+      "recordType": "Safety Training",
+      "title": "SDS document management training",
+      "description": "Train staff to locate and interpret Safety Data Sheets.",
+      "severity": "Low",
+      "location": "Training Room",
+      "findings": "All participants completed the exercise.",
+      "correctiveAction": "Archive attendance and add to induction schedule.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "Inspection",
+      "title": "First aid kit inventory",
+      "description": "Review first aid kit seal, contents, and expiry dates.",
+      "severity": "Medium",
+      "location": "Lab 1",
+      "findings": "Sterile dressings were nearing expiry.",
+      "correctiveAction": "Replenish dressings and document replacement.",
+      "status": "In Progress"
+    },
+    {
+      "recordType": "Incident",
+      "title": "Corrosive container dropped",
+      "description": "An empty acid bottle fell and cracked during handling.",
+      "severity": "Medium",
+      "chemicalCode": "CHM001",
+      "location": "Chemical Store",
+      "findings": "Bottle was stored beyond shelf edge.",
+      "correctiveAction": "Inspect shelf and reposition remaining containers.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "PPE Compliance",
+      "title": "Chemical-resistant glove assessment",
+      "description": "Check glove material suitability for chemicals in use.",
+      "severity": "High",
+      "location": "Lab 2",
+      "findings": "Thin nitrile gloves were used for concentrated solvent work.",
+      "correctiveAction": "Provide compatible gloves and update selection chart.",
+      "status": "Open"
+    },
+    {
+      "recordType": "Safety Training",
+      "title": "Incident reporting procedure training",
+      "description": "Review incident classification and reporting responsibilities.",
+      "severity": "Medium",
+      "location": "Training Room",
+      "findings": "Reporting steps were clear to most participants.",
+      "correctiveAction": "Publish reporting workflow at staff notice boards.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "Inspection",
+      "title": "Storage incompatibility review",
+      "description": "Check separation of acids, bases, oxidizers, and solvents.",
+      "severity": "High",
+      "location": "Chemical Store",
+      "findings": "Base and acid secondary containers required better separation.",
+      "correctiveAction": "Reorganize cabinets by hazard compatibility.",
+      "status": "In Progress"
+    },
+    {
+      "recordType": "Incident",
+      "title": "Fume hood sash left open",
+      "description": "A fume hood sash remained fully open after solvent work ended.",
+      "severity": "Medium",
+      "chemicalCode": "CHM003",
+      "location": "Lab 1",
+      "findings": "Closing procedure was not followed.",
+      "correctiveAction": "Issue reminder and enable visual hood checklist.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "PPE Compliance",
+      "title": "Eye protection visitor audit",
+      "description": "Verify visitor eye protection at the laboratory entrance.",
+      "severity": "Low",
+      "location": "Laboratory Entrance",
+      "findings": "Visitor goggles were available in three sizes.",
+      "correctiveAction": "Maintain spare size inventory.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "Safety Training",
+      "title": "Ladder and step stool safety briefing",
+      "description": "Briefing on safe access equipment for laboratory storage.",
+      "severity": "Medium",
+      "location": "Training Room",
+      "findings": "Two staff needed refresher on maximum standing height.",
+      "correctiveAction": "Conduct refresher and add precaution signage.",
+      "status": "In Progress"
+    },
+    {
+      "recordType": "Inspection",
+      "title": "Electrical equipment safety inspection",
+      "description": "Inspect cords, plugs, and equipment clearances in the laboratory.",
+      "severity": "Medium",
+      "location": "Lab 2",
+      "findings": "One heating plate cord showed surface damage.",
+      "correctiveAction": "Remove equipment and arrange repair or replacement.",
+      "status": "Open"
+    },
+    {
+      "recordType": "Incident",
+      "title": "Pressure buildup in reaction vessel",
+      "description": "A vessel showed temporary pressure increase during a test.",
+      "severity": "Critical",
+      "location": "Lab 2",
+      "findings": "Vent tubing was incorrectly routed.",
+      "correctiveAction": "Stop testing and review the experimental procedure.",
+      "status": "Open"
+    },
+    {
+      "recordType": "PPE Compliance",
+      "title": "Boot and shoe condition review",
+      "description": "Check footwear condition in chemical handling areas.",
+      "severity": "Low",
+      "location": "Lab 1",
+      "findings": "No significant damage detected.",
+      "correctiveAction": "Continue routine visual checks.",
+      "status": "Resolved"
+    },
+    {
+      "recordType": "Safety Training",
+      "title": "Hazardous incident emergency drill",
+      "description": "Scenario drill for evacuation and emergency response coordination.",
+      "severity": "Critical",
+      "location": "Entire Laboratory",
+      "findings": "Evacuation route was completed within the target time.",
+      "correctiveAction": "Document drill findings and share improvement actions.",
+      "status": "In Progress"
+    }
+  ]
+}

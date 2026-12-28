@@ -1,0 +1,221 @@
+/* LabChem Ledger colour theme: one colour pair per page */
+.app-shell{--c1:#4f46e5;--c2:#0891b2}
+.app-shell[data-page="chemicals"]{--c1:#047857;--c2:#4d7c0f}
+.app-shell[data-page="usage"]{--c1:#0369a1;--c2:#4f46e5}
+.app-shell[data-page="disposals"]{--c1:#c2410c;--c2:#be123c}
+.app-shell[data-page="safety"]{--c1:#b45309;--c2:#c2410c}
+.app-shell[data-page="documents"]{--c1:#7c3aed;--c2:#a21caf}
+.app-shell[data-page="alerts"]{--c1:#be123c;--c2:#9d174d}
+.app-shell[data-page="reports"]{--c1:#0f766e;--c2:#0369a1}
+.app-shell[data-page="users"]{--c1:#be185d;--c2:#7e22ce}
+.app-shell[data-page="audit-logs"]{--c1:#475569;--c2:#4338ca}
+.app-shell[data-page="backups"]{--c1:#1d4ed8;--c2:#0f766e}
+.app-shell[data-page="support"]{--c1:#9333ea;--c2:#db2777}
+html body .app-shell{--accent:color-mix(in srgb,var(--c1) 55%,var(--text));--accent-strong:var(--c1);--teal:var(--c1)}
+
+/* headings */
+.app-main h1,.app-main h2,.app-main h3{font-family:'Space Grotesk',sans-serif;letter-spacing:-.01em}
+html body .app-main h1{background:linear-gradient(90deg,color-mix(in srgb,var(--c1) 70%,var(--text)),color-mix(in srgb,var(--c2) 70%,var(--text)));-webkit-background-clip:text;background-clip:text;color:transparent;width:fit-content}
+html body .route-content h2{color:color-mix(in srgb,var(--c1) 65%,var(--text))}
+html body .route-content h3{color:color-mix(in srgb,var(--c2) 65%,var(--text))}
+.route-content h2::after{content:"";display:block;width:42px;height:3px;margin-top:6px;border-radius:3px;background:linear-gradient(90deg,var(--c1),var(--c2));transition:width .3s}
+.route-content section:hover h2::after,.route-content .panel:hover h2::after{width:84px}
+
+/* surfaces */
+html body .route-content .panel{border-radius:16px;border:1px solid color-mix(in srgb,var(--c1) 28%,var(--line));border-top:3px solid var(--c1);transition:box-shadow .25s}
+html body .route-content .panel:hover{box-shadow:0 14px 34px color-mix(in srgb,var(--c1) 22%,transparent)}
+.route-content .quick-action-card{transition:transform .2s,border-color .2s}
+.route-content .quick-action-card:hover{transform:translateY(-4px);border-color:var(--c1)}
+html body .table-wrap th{background:color-mix(in srgb,var(--c1) 18%,var(--surface2));color:var(--text)}
+.table-wrap tbody tr{transition:background .2s}
+.table-wrap tbody tr:hover{background:color-mix(in srgb,var(--c1) 10%,transparent)}
+html body .app-sidebar .app-navigation a{border-radius:10px;transition:transform .2s,background .2s}
+.app-sidebar .app-navigation a:hover{transform:translateX(4px)}
+html body .app-sidebar .app-navigation a.active{background:linear-gradient(90deg,var(--c1),var(--c2));color:#fff}
+
+/* buttons, inputs */
+:where(button,.quick-action-card){position:relative}
+button,.quick-action-card{overflow:hidden}
+html body .route-content :is(.page-heading,.form-actions) button:not(.secondary,.danger),html body button[type="submit"]:not(.secondary,.danger){background:linear-gradient(120deg,var(--c1,#4f46e5),var(--c2,#0891b2));color:#fff;border:0;border-radius:10px}
+button{transition:transform .15s,filter .2s}
+button:hover:not(:disabled){filter:brightness(1.12)}
+button:active:not(:disabled){transform:scale(.96)}
+.app-main :is(input,select,textarea):focus,.login-page input:focus{outline:2px solid var(--c1,#4f46e5);outline-offset:1px}
+.ripple{position:absolute;border-radius:50%;background:currentColor;opacity:.3;pointer-events:none;animation:ripple .55s ease-out forwards}
+@keyframes ripple{from{transform:scale(0)}to{transform:scale(2.5);opacity:0}}
+
+/* login */
+html body .login-page{background:linear-gradient(130deg,#052e24,#065f46,#047857,#0f766e);background-size:300% 300%;animation:none}
+html body .login-page .login-brand :is(h1,p),html body .login-page .login-footer{color:#fff}
+html body .login-page .login-card{border:3px solid #111;border-radius:8px;box-shadow:12px 12px 0 #111}
+html body .login-page .login-button{background:#047857;color:#fff}
+html body .login-page .brand-icon{background:linear-gradient(135deg,#10b981,#047857);color:#fff;animation:rise .5s ease both}
+html body .login-page .login-security svg{color:#047857}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* ---- advanced layer ---- */
+/* page heading becomes a colour banner */
+html body .route-content .page-heading{position:relative;overflow:hidden;padding:26px 28px;border-radius:20px;background:linear-gradient(120deg,var(--c1),var(--c2));color:#fff;box-shadow:0 18px 40px color-mix(in srgb,var(--c1) 35%,transparent)}
+.route-content .page-heading::after{content:"";position:absolute;right:-60px;top:-80px;width:240px;height:240px;border-radius:50%;border:34px solid rgba(255,255,255,.14);animation:float 7s ease-in-out infinite alternate;pointer-events:none}
+html body .route-content .page-heading :is(h1,h2,p,span){color:#fff;background:none}
+.route-content .page-heading h2::after{display:none}
+html body .route-content .page-heading button:not(.secondary,.danger){background:#fff;color:#111827}
+@keyframes float{to{transform:translate(-40px,40px) scale(1.15)}}
+
+/* glass cards with cursor glow */
+html body .route-content .panel{background:radial-gradient(320px circle at var(--mx,-400px) var(--my,-400px),color-mix(in srgb,var(--c1) 16%,transparent),transparent 70%),var(--surface);backdrop-filter:blur(12px)}
+
+/* dashboard stats: a colour each, arriving one by one */
+.dashboard-stat-grid>*{animation:rise .5s ease both;transition:transform .2s,box-shadow .2s;border-bottom:4px solid var(--k,#4f46e5)!important}
+.dashboard-stat-grid>:nth-child(4n+2){--k:#0891b2;animation-delay:.08s}
+.dashboard-stat-grid>:nth-child(4n+3){--k:#d97706;animation-delay:.16s}
+.dashboard-stat-grid>:nth-child(4n){--k:#db2777;animation-delay:.24s}
+.dashboard-stat-grid>:hover{transform:translateY(-6px);box-shadow:0 16px 30px color-mix(in srgb,var(--k) 35%,transparent)}
+.dashboard-stat-grid .dashboard-stat-icon{background:var(--k,#4f46e5)!important;color:#fff!important;box-shadow:0 6px 16px color-mix(in srgb,var(--k,#4f46e5) 28%,transparent)}
+
+/* split-screen login with rising bubbles */
+.login-bubbles{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.login-bubbles i{position:absolute;bottom:-90px;width:var(--s);height:var(--s);left:var(--x);border-radius:50%;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.35);animation:bubble var(--d) linear infinite}
+@keyframes bubble{to{transform:translateY(-120vh)}}
+html body .login-page{position:relative;overflow:hidden}
+html body .login-page .login-container{position:relative;z-index:1}
+@media(min-width:860px){
+html body .login-page .login-container{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;max-width:980px;width:100%}
+html body .login-page .login-brand{text-align:left}
+html body .login-page .login-brand h1{font-size:46px;line-height:1.1}
+html body .login-page .login-footer{grid-column:1/-1;text-align:center}
+}
+
+/* ---- bold blocks theme ---- */
+html:root,html:root[data-theme]{color-scheme:light;--bg:#fffdf5;--surface:#fff;--surface2:#f3f1e8;--line:#111;--text:#111;--muted:#444;--side:#fff;--card:#fff}
+html body,html body .app-shell,html body .app-main{background:#fffdf5;color:#111}
+html body :is(.app-sidebar,.app-topbar,.notification-panel){background:#fff;color:#111;border:0 solid #111;border-right-width:3px;border-bottom-width:3px}
+html body .app-sidebar :is(a,b,span,div,button):not(.active,.active *,.user-avatar){color:#111}
+html body .app-sidebar .app-navigation a.active{background:var(--c1);color:#fff;border:2px solid #111;box-shadow:4px 4px 0 #111}
+html body .route-content .panel,html body .dashboard-stat-grid>*{background:#fff;color:#111;border:3px solid #111!important;border-radius:6px;box-shadow:6px 6px 0 var(--k,var(--c1));backdrop-filter:none}
+html body .route-content .panel:hover,html body .dashboard-stat-grid>:hover{transform:translate(-3px,-3px);box-shadow:10px 10px 0 var(--k,var(--c1))}
+html body .route-content .page-heading{background:var(--c1);border:3px solid #111;border-radius:6px;box-shadow:8px 8px 0 #111}
+html body .route-content .page-heading::after{border-radius:0;border-color:rgba(255,255,255,.2)}
+html body .app-main :is(input,select,textarea),html body .login-page input{background:#fff;color:#111;border:2px solid #111;border-radius:4px}
+html body .app-main button,html body .login-page .login-button{border:2px solid #111;border-radius:4px;box-shadow:3px 3px 0 #111}
+html body .login-page{background:#facc15;animation:none}
+html body .login-page .login-brand :is(h1,p),html body .login-page .login-footer{color:#111}
+html body .login-page .login-card{border:3px solid #111;border-radius:8px;box-shadow:12px 12px 0 #111}
+html body .login-page .login-button{background:#4338ca;color:#fff}
+html body .login-page .login-bubbles i{background:#fff;border:3px solid #111;border-radius:6px}
+
+/* ---- working midnight and selected-row overrides ---- */
+html:root[data-theme="midnight"]{color-scheme:dark;--bg:#07111f;--surface:#101b2d;--surface2:#16243a;--line:#314158;--text:#f2f7ff;--muted:#b6c5d8;--side:#091423;--card:#101b2d}
+html:root[data-theme="midnight"] body,
+html:root[data-theme="midnight"] body .app-shell,
+html:root[data-theme="midnight"] body .app-main{background:linear-gradient(145deg,#07111f,#0b1728 62%,#0a1d28)!important;color:#f2f7ff}
+html:root[data-theme="midnight"] .app-sidebar,
+html:root[data-theme="midnight"] .app-topbar,
+html:root[data-theme="midnight"] .notification-panel{background:rgba(9,20,35,.96)!important;color:#f2f7ff!important;border-color:#314158!important}
+html:root[data-theme="midnight"] .app-main :is(p,small,span,li,td,label,dt,dd){color:#cbd7e7!important}
+html:root[data-theme="midnight"] .app-main :is(h1,h2,h3,b,strong,th){color:#f4f8ff!important;-webkit-text-fill-color:#f4f8ff!important;background:none!important;text-shadow:none}
+html:root[data-theme="midnight"] .app-main :is(input,select,textarea){background:#111e32!important;color:#f7fbff!important;border:1px solid #4a5d75!important}
+html:root[data-theme="midnight"] .app-main input::placeholder,
+html:root[data-theme="midnight"] .app-main textarea::placeholder{color:#94a9c2!important}
+html:root[data-theme="midnight"] .route-content .panel,
+html:root[data-theme="midnight"] .dashboard-stat-grid>*{background:rgba(16,27,45,.96)!important;color:#f2f7ff!important;border-color:#314158!important;box-shadow:0 14px 34px rgba(0,0,0,.28)!important}
+html:root[data-theme="midnight"] .table-wrap th{background:#16243a!important;color:#f4f8ff!important}
+html:root[data-theme="midnight"] .table-wrap tbody tr:hover{background:rgba(78,156,255,.12)!important}
+html:root[data-theme="midnight"] .table-wrap tbody tr.selected-row{background:linear-gradient(90deg,rgba(78,156,255,.24),rgba(94,234,212,.14))!important;outline:2px solid #67e8f9;outline-offset:-2px}
+html:root[data-theme="midnight"] .table-wrap tbody tr{cursor:pointer}
+html:root[data-theme="midnight"] .table-wrap tbody tr button,
+html:root[data-theme="midnight"] .table-wrap tbody tr input,
+html:root[data-theme="midnight"] .table-wrap tbody tr a{cursor:pointer}
+
+html:root[data-theme="midnight"] .sidebar-user,
+html body .sidebar-user{background:linear-gradient(135deg,#4338ca 0%,#7c3aed 48%,#0891b2 100%)!important;border:1px solid rgba(255,255,255,.28)!important;box-shadow:0 10px 24px rgba(67,56,202,.28);color:#fff!important}
+html body .sidebar-user b,
+html body .sidebar-user small,
+html:root[data-theme="midnight"] .sidebar-user b,
+html:root[data-theme="midnight"] .sidebar-user small{color:#fff!important}
+html body .sidebar-user .user-avatar,
+html:root[data-theme="midnight"] .sidebar-user .user-avatar{background:rgba(255,255,255,.18)!important;color:#fff!important;border:1px solid rgba(255,255,255,.35)}
+
+html:root[data-theme="midnight"] .route-content .page-heading :is(h1,h2,h3,p,span){color:#fff!important;-webkit-text-fill-color:#fff!important}
+html:root[data-theme="midnight"] .app-navigation a{color:#cbd7e7!important}
+html:root[data-theme="midnight"] .app-navigation a.active{color:#fff!important}
+
+/* refreshed login palette: cool laboratory blues and teal */
+html body .login-page{background:radial-gradient(ellipse at 15% 15%,#d9f7f2 0,transparent 42%),linear-gradient(135deg,#eaf4ff,#c8e8f4 52%,#b7e5df)!important}
+html body .login-page::before{content:"";position:absolute;inset:-5%;z-index:0;background:url("/chemistry-login-bg.svg") center/cover no-repeat;opacity:.9;pointer-events:none;will-change:transform;animation:chemistry-scene-drift 5s ease-in-out infinite alternate}
+@keyframes chemistry-scene-drift{from{transform:translate3d(0,-18px,0) scale(1.03)}to{transform:translate3d(0,18px,0) scale(1.04)}}
+html body .login-page .login-brand :is(h1,p),
+html body .login-page .login-footer{color:#123047}
+html body .login-page .login-brand p{opacity:.78}
+html body .login-page .login-card{background:rgba(255,255,255,.94);color:#16334a;border:2px solid #168b91;border-top:4px solid #168b91;border-radius:18px;box-shadow:10px 12px 0 rgba(22,139,145,.2);backdrop-filter:blur(14px)}
+html body .login-page .login-heading h2{color:#123047}
+html body .login-page .login-heading p,
+html body .login-page .form-group label,
+html body .login-page .login-security{color:#526b7e}
+html body .login-page input{background:#f6fbff;color:#16334a;border:1px solid #a9c5d3;border-radius:9px}
+html body .login-page input::placeholder{color:#8299a8}
+html body .login-page input:focus{border-color:#168b91;box-shadow:0 0 0 3px rgba(22,139,145,.15)}
+html body .login-page .login-button{background:linear-gradient(110deg,#087f8c,#1766a5);color:#fff;border:0;border-radius:9px;box-shadow:0 6px 16px rgba(8,127,140,.25)}
+html body .login-page .login-button:hover{filter:brightness(1.08);box-shadow:0 8px 20px rgba(8,127,140,.32)}
+html body .login-page .brand-icon{background:linear-gradient(135deg,#20b9ae,#1766a5);color:#fff;border-color:rgba(255,255,255,.7);box-shadow:0 10px 25px rgba(22,139,145,.25)}
+html body .login-page .login-security svg{color:#168b91}
+html body .login-page .login-bubbles i{background:rgba(255,255,255,.32);border:1px solid rgba(22,139,145,.25);border-radius:50%;box-shadow:0 0 16px rgba(32,185,174,.14)}
+
+/* continuously animated laboratory login atmosphere */
+html body .login-page::before{opacity:.26;animation:chemistry-scene-drift 28s ease-in-out infinite alternate}
+html body .login-page::after{content:"";position:absolute;inset:-22%;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 22% 28%,rgba(32,185,174,.22),transparent 34%),radial-gradient(ellipse at 78% 72%,rgba(23,102,165,.16),transparent 38%);opacity:.55;will-change:transform,opacity;animation:login-ambient-glow 14s ease-in-out infinite alternate}
+html body .login-page .login-science-scene{position:absolute;inset:0;z-index:1;overflow:hidden;pointer-events:none;will-change:transform}
+html body .login-page .molecule-network{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.molecule{transform-box:view-box;transform-origin:center;will-change:transform;animation:molecule-drift-one 19s ease-in-out infinite alternate}
+.molecule-two{animation-name:molecule-drift-two;animation-duration:23s;animation-delay:-8s}
+.molecule-bond{fill:none;stroke:rgba(22,139,145,.38);stroke-width:2;stroke-dasharray:10 16;stroke-linecap:round;animation:molecule-flow 9s linear infinite}
+.molecule-two .molecule-bond{stroke:#3d9db3;animation-duration:13s;animation-direction:reverse}
+.molecule-node{fill:#fff;stroke:#21a99f;stroke-width:2;filter:drop-shadow(0 0 5px rgba(32,185,174,.4));transform-box:fill-box;transform-origin:center;animation:molecule-pulse 3.8s ease-in-out infinite alternate}
+.molecule-node:nth-of-type(3n){animation-delay:-1.6s}
+html body .login-page .login-flask{position:absolute;width:clamp(94px,12vw,154px);height:auto;opacity:.62;filter:drop-shadow(0 10px 24px rgba(22,139,145,.18));will-change:transform;animation:flask-float-left 8s ease-in-out infinite alternate}
+html body .login-page .flask-left{left:clamp(18px,7vw,110px);bottom:8%;}
+html body .login-page .flask-right{right:clamp(18px,7vw,110px);top:9%;opacity:.48;animation-name:flask-float-right;animation-duration:10s;animation-delay:-3s}
+.flask-glass{fill:rgba(255,255,255,.1);stroke:rgba(22,139,145,.68);stroke-width:2.4}
+.flask-neck{fill:none;stroke:rgba(22,139,145,.72);stroke-width:2.4;stroke-linecap:round}
+.flask-highlight{fill:none;stroke:rgba(255,255,255,.9);stroke-width:3;stroke-linecap:round;opacity:.65}
+.flask-liquid-wave{fill:rgba(32,185,174,.62);transform-box:fill-box;transform-origin:center;animation:flask-wave 4.2s ease-in-out infinite alternate}
+.flask-liquid-wave-back{fill:rgba(23,102,165,.35);animation-duration:5.5s;animation-direction:alternate-reverse}
+.flask-bubble{fill:#e9ffff;filter:drop-shadow(0 0 4px rgba(32,185,174,.8));transform-box:fill-box;transform-origin:center;animation:flask-bubble-rise 3.8s ease-in infinite}
+.flask-bubble.bubble-b{animation-delay:-1.3s;animation-duration:4.6s}
+.flask-bubble.bubble-c{animation-delay:-2.2s;animation-duration:3.4s}
+html body .login-page .login-particles{position:absolute;inset:0}
+html body .login-page .login-particles i{position:absolute;left:var(--x);top:var(--y);width:4px;height:4px;border-radius:50%;background:#fff;box-shadow:0 0 12px 2px rgba(32,185,174,.5);opacity:0;animation:login-particle-drift var(--duration) ease-in-out var(--delay) infinite alternate;will-change:transform,opacity}
+html body .login-page .login-bubbles{z-index:1}
+html body .login-page .login-bubbles i{will-change:transform,opacity;--bubble-drift:18px}
+html body .login-page .login-bubbles i:nth-child(odd){--bubble-drift:-16px}
+html body .login-page .login-container{z-index:2}
+html body .login-page .brand-icon-motion{display:flex;justify-content:center}
+html body .login-page .brand-icon{transform-origin:center;will-change:transform;animation:login-logo-float 4s ease-in-out infinite alternate,login-logo-glow 5s ease-in-out infinite alternate}
+html body .login-page .login-card-motion{width:100%;min-width:0}
+html body .login-page .login-card{animation:login-card-float 7s ease-in-out 1s infinite alternate;transition:box-shadow .3s ease,border-color .3s ease}
+html body .login-page .login-card:hover{box-shadow:12px 15px 0 rgba(22,139,145,.25),0 25px 65px rgba(16,87,111,.18);border-color:#20a9a7}
+html body .login-page .login-card input{transition:border-color .22s ease,box-shadow .22s ease,transform .22s ease}
+html body .login-page .login-card input:focus{transform:translateY(-1px)}
+html body .login-page .login-button{position:relative;isolation:isolate;overflow:hidden;transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .25s ease,filter .25s ease}
+html body .login-page .login-button::before{content:"";position:absolute;z-index:0;inset:-40% auto -40% -55%;width:35%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.48),transparent);transform:translateX(-150%) skewX(-18deg);animation:login-button-shine 5s ease-in-out infinite;pointer-events:none}
+html body .login-page .login-button-label{position:relative;z-index:1}
+html body .login-page .login-button:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 12px 25px rgba(8,127,140,.34)}
+html body .login-page .login-button:active:not(:disabled){transform:translateY(1px) scale(.985)}
+@keyframes molecule-flow{to{stroke-dashoffset:-104}}
+@keyframes molecule-drift-one{from{transform:translate3d(-9px,7px,0)}to{transform:translate3d(12px,-12px,0)}}
+@keyframes molecule-drift-two{from{transform:translate3d(10px,-8px,0)}to{transform:translate3d(-12px,10px,0)}}
+@keyframes molecule-pulse{from{opacity:.48;transform:scale(.88)}to{opacity:1;transform:scale(1.12)}}
+@keyframes flask-float-left{from{transform:translate3d(0,-9px,0) rotate(-2deg)}to{transform:translate3d(0,10px,0) rotate(2deg)}}
+@keyframes flask-float-right{from{transform:translate3d(0,10px,0) rotate(2deg)}to{transform:translate3d(0,-10px,0) rotate(-2deg)}}
+@keyframes flask-wave{from{transform:translateX(-7px)}to{transform:translateX(7px)}}
+@keyframes flask-bubble-rise{0%{opacity:0;transform:translateY(15px) scale(.75)}25%{opacity:.9}100%{opacity:0;transform:translateY(-34px) scale(1.05)}}
+@keyframes login-particle-drift{0%{opacity:0;transform:translate3d(0,0,0) scale(.7)}25%{opacity:.75}100%{opacity:.12;transform:translate3d(var(--dx),var(--dy),0) scale(1.25)}}
+@keyframes login-logo-float{from{transform:translate3d(0,0,0) rotate(-2deg)}to{transform:translate3d(0,-7px,0) rotate(2deg)}}
+@keyframes login-logo-glow{from{box-shadow:0 10px 25px rgba(22,139,145,.22)}to{box-shadow:0 12px 32px rgba(32,185,174,.42)}}
+@keyframes login-card-float{from{transform:translate3d(0,0,0)}to{transform:translate3d(0,-4px,0)}}
+@keyframes login-button-shine{0%,55%{transform:translateX(-150%) skewX(-18deg)}80%,100%{transform:translateX(420%) skewX(-18deg)}}
+@keyframes login-ambient-glow{0%{opacity:.35;transform:translate3d(-1.5%,1%,0) scale(.98)}100%{opacity:.75;transform:translate3d(1.5%,-1%,0) scale(1.04)}}
+@keyframes bubble{0%{opacity:0;transform:translate3d(0,0,0) scale(.8)}8%{opacity:.55}90%{opacity:.48}100%{opacity:0;transform:translate3d(var(--bubble-drift,18px),-120vh,0) scale(1.12)}}
+@media(max-width:600px){html body .login-page .login-flask{opacity:.3}html body .login-page .flask-left{left:-5px}html body .login-page .flask-right{right:-5px}}
+@media(prefers-reduced-motion:reduce){html body .login-page .login-ambient-glow{animation:none!important}html body .login-page .molecule,html body .login-page .login-flask,html body .login-page .login-particles i{animation:none!important}}

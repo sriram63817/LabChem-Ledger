@@ -1,0 +1,3 @@
+const mongoose=require("mongoose");
+const schema=new mongoose.Schema({chemical:{type:mongoose.Schema.Types.ObjectId,ref:"Chemical",required:true},batch:{type:mongoose.Schema.Types.ObjectId,ref:"ChemicalBatch",required:true},quantity:{type:Number,required:true,min:0.001},unit:{type:String,enum:["g","kg","ml","L"],required:true},reason:{type:String,required:true,trim:true},notes:{type:String,trim:true,default:""},reportedBy:{type:mongoose.Schema.Types.ObjectId,ref:"User",required:true},status:{type:String,enum:["Pending","Converted","Dismissed"],default:"Pending"},convertedTo:{type:mongoose.Schema.Types.ObjectId,ref:"Disposal",default:null}}, {timestamps:true});
+module.exports=mongoose.model("DisposalIndication",schema);
